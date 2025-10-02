@@ -1,0 +1,6 @@
+appId: com.careem.acma.qa
+---
+- tapOn:
+    id: edit_otp_code
+- inputText: "1234"
+- tapOn: I'll do this later

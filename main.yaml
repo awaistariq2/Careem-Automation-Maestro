@@ -1,0 +1,7 @@
+appId: com.careem.acma.qa
+---
+# - runFlow: ./flows/launch.yaml
+- runFlow: ./flows/login.yaml
+- runFlow: ./flows/country_selection.yaml
+- runFlow: ./flows/otp.yaml
+- runFlow: ./flows/payment_transfer.yaml

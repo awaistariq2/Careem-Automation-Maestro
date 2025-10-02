@@ -1,0 +1,12 @@
+appId: com.careem.acma.qa
+---
+- tapOn:
+    id: img_country_flag
+- inputText: "United Arab Emirates"
+- tapOn:
+    point: 0%,15%
+- tapOn:
+    text: United Arab Emirates
+    index: 1
+- tapOn:
+    id: btn_continue

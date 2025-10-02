@@ -1,0 +1,7 @@
+appId: com.careem.acma.qa
+---
+- launchApp:
+    clearState: true
+- assertVisible:
+    id: ContinueWithPhoneNumber
+    delay: 4000

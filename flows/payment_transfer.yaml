@@ -1,0 +1,18 @@
+appId: com.careem.acma.qa
+---
+- tapOn: payText
+- tapOn: Tab 1
+- tapOn: hkrqdrtvqd
+- inputText: "20"
+- tapOn: Type a message for hkrqdrtvqd
+- inputText: "hey transfer"
+- tapOn: Continue
+- tapOn: Select payment method
+# - tapOn: Transfer with Careem Pay
+- tapOn:
+    point: 82%,73%
+- tapOn: Edit
+- tapOn:
+    point: 83%,46%
+- tapOn: Confirm
+- tapOn: Transfer with Careem Pay

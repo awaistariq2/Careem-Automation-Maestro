@@ -1,0 +1,5 @@
+appId: com.careem.acma.qa
+---
+- tapOn: Continue with phone number
+- tapOn: 301 2345678
+- inputText: "520800505"
